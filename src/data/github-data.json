@@ -1,24 +1,39 @@
 {
-  "lastUpdated": "2026-12-02T14:40:00.185Z",
+  "lastUpdated": "2026-12-03T19:06:39.546Z",
   "yesterday": {
-    "commitCount": 2,
+    "commitCount": 15,
     "commits": [
       {
         "repo": "household-food",
-        "message": "Organize household-food documentation",
-        "time": "14:10"
+        "message": "レシートの訂正・取り消しと過去版表示を実装",
+        "time": "15:40"
       },
       {
         "repo": "household-food",
-        "message": "Add initial requirements and design documents",
-        "time": "14:01"
+        "message": "T10の訂正・取り消しと支払い方法によらない購入額の扱いを設計",
+        "time": "14:57"
+      },
+      {
+        "repo": "household-food",
+        "message": "コミットメッセージの日本語方針と履歴の検証結果を記録",
+        "time": "12:06"
+      },
+      {
+        "repo": "household-food",
+        "message": "T04のDB移行と検証済みの完了結果を文書化",
+        "time": "05:12"
+      },
+      {
+        "repo": "household-food",
+        "message": "D1の共通基盤として版・操作履歴・マイグレーションを追加",
+        "time": "04:07"
       }
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 61,
+      "percent": 63,
       "color": "#3178c6"
     },
     {
@@ -33,11 +48,11 @@
     },
     {
       "name": "Python",
-      "percent": 10,
+      "percent": 8,
       "color": "#3572A5"
     }
   ],
   "weeklyStats": {
-    "currentCommits": 2
+    "currentCommits": 19
   }
 }
