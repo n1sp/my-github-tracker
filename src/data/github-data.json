@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026-12-10T07:11:10.515Z",
+  "lastUpdated": "2026-12-11T08:41:41.420Z",
   "yesterday": {
-    "commitCount": 0,
-    "commits": []
+    "commitCount": 2,
+    "commits": [
+      {
+        "repo": "household-food",
+        "message": "Accessの署名検証に使うjoseを固定",
+        "time": "12:14"
+      },
+      {
+        "repo": "household-food",
+        "message": "初版で在庫品目の追加と名称変更を扱う要件を確定",
+        "time": "10:27"
+      }
+    ]
   },
   "languages": [
     {
@@ -27,6 +38,6 @@
     }
   ],
   "weeklyStats": {
-    "currentCommits": 11
+    "currentCommits": 2
   }
 }
