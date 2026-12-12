@@ -1,43 +1,58 @@
 {
-  "lastUpdated": "2026-12-11T08:41:41.420Z",
+  "lastUpdated": "2026-12-12T08:58:20.471Z",
   "yesterday": {
-    "commitCount": 2,
+    "commitCount": 6,
     "commits": [
       {
         "repo": "household-food",
-        "message": "Accessの署名検証に使うjoseを固定",
-        "time": "12:14"
+        "message": "T16の検証用WorkerとD1の配置結果を記録",
+        "time": "01:30"
       },
       {
         "repo": "household-food",
-        "message": "初版で在庫品目の追加と名称変更を扱う要件を確定",
-        "time": "10:27"
+        "message": "検証世帯と架空予算を再実行可能な初期データとして用意",
+        "time": "01:22"
+      },
+      {
+        "repo": "household-food",
+        "message": "R2の契約なしで写真なしの世帯共有を検証できる構成を追加",
+        "time": "01:18"
+      },
+      {
+        "repo": "household-food",
+        "message": "T16の検証費用と公開ホストの選択肢を整理",
+        "time": "01:15"
+      },
+      {
+        "repo": "household-food",
+        "message": "在庫・世帯共有の検証結果と検証環境の準備を記録",
+        "time": "01:09"
       }
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 63,
+      "percent": 62,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "percent": 18,
+      "percent": 21,
       "color": "#f1e05a"
     },
     {
       "name": "Others",
-      "percent": 11,
+      "percent": 10,
       "color": "#8b949e"
     },
     {
       "name": "Python",
-      "percent": 8,
+      "percent": 7,
       "color": "#3572A5"
     }
   ],
   "weeklyStats": {
-    "currentCommits": 2
+    "currentCommits": 13
   }
 }
