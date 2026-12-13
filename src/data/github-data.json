@@ -1,34 +1,8 @@
 {
-  "lastUpdated": "2026-12-12T08:58:20.471Z",
+  "lastUpdated": "2026-12-13T07:07:32.035Z",
   "yesterday": {
-    "commitCount": 6,
-    "commits": [
-      {
-        "repo": "household-food",
-        "message": "T16の検証用WorkerとD1の配置結果を記録",
-        "time": "01:30"
-      },
-      {
-        "repo": "household-food",
-        "message": "検証世帯と架空予算を再実行可能な初期データとして用意",
-        "time": "01:22"
-      },
-      {
-        "repo": "household-food",
-        "message": "R2の契約なしで写真なしの世帯共有を検証できる構成を追加",
-        "time": "01:18"
-      },
-      {
-        "repo": "household-food",
-        "message": "T16の検証費用と公開ホストの選択肢を整理",
-        "time": "01:15"
-      },
-      {
-        "repo": "household-food",
-        "message": "在庫・世帯共有の検証結果と検証環境の準備を記録",
-        "time": "01:09"
-      }
-    ]
+    "commitCount": 0,
+    "commits": []
   },
   "languages": [
     {
