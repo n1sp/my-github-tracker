@@ -1,8 +1,29 @@
 {
-  "lastUpdated": "2026-12-13T07:07:32.035Z",
+  "lastUpdated": "2026-12-14T07:13:58.053Z",
   "yesterday": {
-    "commitCount": 0,
-    "commits": []
+    "commitCount": 4,
+    "commits": [
+      {
+        "repo": "household-food",
+        "message": "写真なし登録で0バイトの本文を受け付ける",
+        "time": "16:17"
+      },
+      {
+        "repo": "household-food",
+        "message": "T16の検証世帯2人分の所属照合を記録",
+        "time": "16:03"
+      },
+      {
+        "repo": "household-food",
+        "message": "T16の検証世帯への1人目の所属登録を記録",
+        "time": "16:02"
+      },
+      {
+        "repo": "household-food",
+        "message": "T16の検証環境の公開と未ログイン時の検証結果を記録",
+        "time": "15:58"
+      }
+    ]
   },
   "languages": [
     {
@@ -27,6 +48,6 @@
     }
   ],
   "weeklyStats": {
-    "currentCommits": 13
+    "currentCommits": 17
   }
 }
