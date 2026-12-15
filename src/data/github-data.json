@@ -1,34 +1,39 @@
 {
-  "lastUpdated": "2026-12-14T07:13:58.053Z",
+  "lastUpdated": "2026-12-15T13:30:47.415Z",
   "yesterday": {
-    "commitCount": 4,
+    "commitCount": 11,
     "commits": [
       {
         "repo": "household-food",
-        "message": "写真なし登録で0バイトの本文を受け付ける",
-        "time": "16:17"
+        "message": "Merge pull request #1 from n1sp/codex/phase2-contracts",
+        "time": "13:21"
       },
       {
         "repo": "household-food",
-        "message": "T16の検証世帯2人分の所属照合を記録",
-        "time": "16:03"
+        "message": "世帯作成トリガーを既存D1試験のSQL読込に合わせる",
+        "time": "13:17"
       },
       {
         "repo": "household-food",
-        "message": "T16の検証世帯への1人目の所属登録を記録",
-        "time": "16:02"
+        "message": "②の設定・画像契約と世帯設定DDL、祝日暦を追加",
+        "time": "10:29"
       },
       {
         "repo": "household-food",
-        "message": "T16の検証環境の公開と未ログイン時の検証結果を記録",
-        "time": "15:58"
+        "message": "初回確定で元写真を削除する設計と検証時の費用確認を整理",
+        "time": "16:54"
+      },
+      {
+        "repo": "household-food",
+        "message": "購入明細を長期保持し日次バックアップを直近30日分に戻す",
+        "time": "16:48"
       }
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 62,
+      "percent": 60,
       "color": "#3178c6"
     },
     {
@@ -43,11 +48,11 @@
     },
     {
       "name": "Python",
-      "percent": 7,
+      "percent": 9,
       "color": "#3572A5"
     }
   ],
   "weeklyStats": {
-    "currentCommits": 17
+    "currentCommits": 29
   }
 }
