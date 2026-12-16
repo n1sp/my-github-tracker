@@ -1,24 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T08:11:36.968Z",
+  "lastUpdated": "2026-12-16T23:37:03.041Z",
   "yesterday": {
-    "commitCount": 3,
-    "commits": [
-      {
-        "repo": "household-food",
-        "message": "Merge pull request #1 from n1sp/codex/phase2-contracts",
-        "time": "13:21"
-      },
-      {
-        "repo": "household-food",
-        "message": "世帯作成トリガーを既存D1試験のSQL読込に合わせる",
-        "time": "13:17"
-      },
-      {
-        "repo": "household-food",
-        "message": "②の設定・画像契約と世帯設定DDL、祝日暦を追加",
-        "time": "10:29"
-      }
-    ]
+    "commitCount": 0,
+    "commits": []
   },
   "languages": [
     {
