@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-15T13:30:47.415Z",
+  "lastUpdated": "2026-12-16T08:11:36.968Z",
   "yesterday": {
-    "commitCount": 11,
+    "commitCount": 3,
     "commits": [
       {
         "repo": "household-food",
@@ -17,38 +17,28 @@
         "repo": "household-food",
         "message": "②の設定・画像契約と世帯設定DDL、祝日暦を追加",
         "time": "10:29"
-      },
-      {
-        "repo": "household-food",
-        "message": "初回確定で元写真を削除する設計と検証時の費用確認を整理",
-        "time": "16:54"
-      },
-      {
-        "repo": "household-food",
-        "message": "購入明細を長期保持し日次バックアップを直近30日分に戻す",
-        "time": "16:48"
       }
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 60,
+      "percent": 63,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "percent": 21,
+      "percent": 20,
       "color": "#f1e05a"
     },
     {
       "name": "Others",
-      "percent": 10,
+      "percent": 9,
       "color": "#8b949e"
     },
     {
       "name": "Python",
-      "percent": 9,
+      "percent": 8,
       "color": "#3572A5"
     }
   ],
