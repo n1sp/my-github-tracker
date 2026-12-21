@@ -1,8 +1,34 @@
 {
-  "lastUpdated": "2026-12-20T20:50:14.785Z",
+  "lastUpdated": "2026-12-21T23:52:00.824Z",
   "yesterday": {
-    "commitCount": 0,
-    "commits": []
+    "commitCount": 8,
+    "commits": [
+      {
+        "repo": "household-food",
+        "message": "統合版の検証環境への反映結果を記録",
+        "time": "13:03"
+      },
+      {
+        "repo": "household-food",
+        "message": "PR #6 初版機能と検証用の画面・OCR改善を統合",
+        "time": "13:00"
+      },
+      {
+        "repo": "household-food",
+        "message": "PR #13 初版の確認を絞り実R2とGemma 4を検証",
+        "time": "12:59"
+      },
+      {
+        "repo": "household-food",
+        "message": "画面改善と実OCR検証の進捗を統合",
+        "time": "12:58"
+      },
+      {
+        "repo": "household-food",
+        "message": "PR #12 購入履歴と設定画面を整理しビルドIDを表示",
+        "time": "12:55"
+      }
+    ]
   },
   "languages": [
     {
@@ -12,21 +38,21 @@
     },
     {
       "name": "JavaScript",
-      "percent": 20,
+      "percent": 22,
       "color": "#f1e05a"
     },
     {
       "name": "Others",
-      "percent": 9,
+      "percent": 8,
       "color": "#8b949e"
     },
     {
       "name": "Python",
-      "percent": 8,
+      "percent": 7,
       "color": "#3572A5"
     }
   ],
   "weeklyStats": {
-    "currentCommits": 16
+    "currentCommits": 28
   }
 }
