@@ -1,58 +1,48 @@
 {
-  "lastUpdated": "2026-12-21T23:52:00.824Z",
+  "lastUpdated": "2026-12-22T22:33:35.521Z",
   "yesterday": {
-    "commitCount": 8,
+    "commitCount": 1,
     "commits": [
       {
-        "repo": "household-food",
-        "message": "統合版の検証環境への反映結果を記録",
-        "time": "13:03"
-      },
-      {
-        "repo": "household-food",
-        "message": "PR #6 初版機能と検証用の画面・OCR改善を統合",
-        "time": "13:00"
-      },
-      {
-        "repo": "household-food",
-        "message": "PR #13 初版の確認を絞り実R2とGemma 4を検証",
-        "time": "12:59"
-      },
-      {
-        "repo": "household-food",
-        "message": "画面改善と実OCR検証の進捗を統合",
-        "time": "12:58"
-      },
-      {
-        "repo": "household-food",
-        "message": "PR #12 購入履歴と設定画面を整理しビルドIDを表示",
-        "time": "12:55"
+        "repo": "n1sp-tech-blog",
+        "message": "Initialize Astro technical blog",
+        "time": "16:01"
       }
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 63,
+      "percent": 56,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "percent": 22,
+      "percent": 23,
       "color": "#f1e05a"
     },
     {
-      "name": "Others",
+      "name": "Python",
       "percent": 8,
+      "color": "#3572A5"
+    },
+    {
+      "name": "Astro",
+      "percent": 5,
       "color": "#8b949e"
     },
     {
-      "name": "Python",
-      "percent": 7,
-      "color": "#3572A5"
+      "name": "CSS",
+      "percent": 5,
+      "color": "#563d7c"
+    },
+    {
+      "name": "Others",
+      "percent": 3,
+      "color": "#8b949e"
     }
   ],
   "weeklyStats": {
-    "currentCommits": 28
+    "currentCommits": 21
   }
 }
