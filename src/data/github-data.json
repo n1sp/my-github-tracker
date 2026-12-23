@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-22T22:33:35.521Z",
+  "lastUpdated": "2026-12-23T22:21:00.304Z",
   "yesterday": {
     "commitCount": 1,
     "commits": [
       {
         "repo": "n1sp-tech-blog",
-        "message": "Initialize Astro technical blog",
-        "time": "16:01"
+        "message": "Refine blog archive, search, and about pages",
+        "time": "01:32"
       }
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 56,
+      "percent": 57,
       "color": "#3178c6"
     },
     {
@@ -23,26 +23,21 @@
     },
     {
       "name": "Python",
-      "percent": 8,
+      "percent": 7,
       "color": "#3572A5"
     },
     {
-      "name": "Astro",
-      "percent": 5,
+      "name": "Others",
+      "percent": 7,
       "color": "#8b949e"
     },
     {
-      "name": "CSS",
-      "percent": 5,
-      "color": "#563d7c"
-    },
-    {
-      "name": "Others",
-      "percent": 3,
+      "name": "Astro",
+      "percent": 6,
       "color": "#8b949e"
     }
   ],
   "weeklyStats": {
-    "currentCommits": 21
+    "currentCommits": 16
   }
 }
