@@ -1,12 +1,17 @@
 {
-  "lastUpdated": "2026-12-23T22:21:00.304Z",
+  "lastUpdated": "2026-12-24T22:16:10.894Z",
   "yesterday": {
-    "commitCount": 1,
+    "commitCount": 2,
     "commits": [
       {
         "repo": "n1sp-tech-blog",
-        "message": "Refine blog archive, search, and about pages",
-        "time": "01:32"
+        "message": "Merge pull request #1 from n1sp/docs/writing-templates-v0.1",
+        "time": "11:24"
+      },
+      {
+        "repo": "n1sp-tech-blog",
+        "message": "docs: expand article writing templates (v0.1)",
+        "time": "11:20"
       }
     ]
   },
@@ -38,6 +43,6 @@
     }
   ],
   "weeklyStats": {
-    "currentCommits": 16
+    "currentCommits": 12
   }
 }
