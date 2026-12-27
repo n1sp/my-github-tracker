@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T21:08:29.637Z",
+  "lastUpdated": "2026-12-27T21:37:45.413Z",
   "yesterday": {
     "commitCount": 0,
     "commits": []
@@ -7,27 +7,27 @@
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 57,
+      "percent": 62,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "percent": 23,
+      "percent": 22,
       "color": "#f1e05a"
-    },
-    {
-      "name": "Python",
-      "percent": 7,
-      "color": "#3572A5"
-    },
-    {
-      "name": "Others",
-      "percent": 7,
-      "color": "#8b949e"
     },
     {
       "name": "Astro",
       "percent": 6,
+      "color": "#8b949e"
+    },
+    {
+      "name": "CSS",
+      "percent": 6,
+      "color": "#563d7c"
+    },
+    {
+      "name": "Others",
+      "percent": 4,
       "color": "#8b949e"
     }
   ],
