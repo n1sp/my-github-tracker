@@ -1,48 +1,63 @@
 {
-  "lastUpdated": "2026-12-29T22:54:09.108Z",
+  "lastUpdated": "2026-12-30T23:00:38.610Z",
   "yesterday": {
-    "commitCount": 1,
+    "commitCount": 5,
     "commits": [
       {
+        "repo": "household-food",
+        "message": "OCR指示をreceipt-v2へ復元する",
+        "time": "08:02"
+      },
+      {
+        "repo": "household-food",
+        "message": "実機で未印字の商品が生成されたためOCR指示をv2に戻す",
+        "time": "08:01"
+      },
+      {
+        "repo": "household-food",
+        "message": "OCRの行ずれと税・値引きの誤読を抑える指示を追加",
+        "time": "07:12"
+      },
+      {
+        "repo": "household-food",
+        "message": "レシートの複数行明細と税・割引の読み取り指示を具体化",
+        "time": "07:12"
+      },
+      {
         "repo": "n1sp-desktop",
-        "message": "docs: READMEに操作・導入・更新・復元手順を整理",
-        "time": "01:39"
+        "message": "feat: add Phase 3 themes, wallpaper management and profile personalization",
+        "time": "07:09"
       }
     ]
   },
   "languages": [
     {
       "name": "TypeScript",
-      "percent": 54,
+      "percent": 53,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "percent": 20,
+      "percent": 19,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "percent": 9,
-      "color": "#8b949e"
-    },
-    {
-      "name": "Astro",
-      "percent": 6,
+      "percent": 12,
       "color": "#8b949e"
     },
     {
       "name": "Others",
-      "percent": 6,
+      "percent": 11,
       "color": "#8b949e"
     },
     {
-      "name": "CSS",
+      "name": "Astro",
       "percent": 5,
-      "color": "#563d7c"
+      "color": "#8b949e"
     }
   ],
   "weeklyStats": {
-    "currentCommits": 5
+    "currentCommits": 9
   }
 }
