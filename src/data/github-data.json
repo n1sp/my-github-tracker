@@ -1,63 +1,63 @@
 {
-  "lastUpdated": "2026-12-30T23:00:38.610Z",
+  "lastUpdated": "2026-12-31T22:53:55.251Z",
   "yesterday": {
-    "commitCount": 5,
+    "commitCount": 11,
     "commits": [
       {
-        "repo": "household-food",
-        "message": "OCR指示をreceipt-v2へ復元する",
-        "time": "08:02"
+        "repo": "n1sp",
+        "message": "docs: make profile voice casual and simplify tech stack",
+        "time": "17:42"
       },
       {
-        "repo": "household-food",
-        "message": "実機で未印字の商品が生成されたためOCR指示をv2に戻す",
-        "time": "08:01"
+        "repo": "n1sp",
+        "message": "design: add cohesive tech stack graphic",
+        "time": "17:42"
       },
       {
-        "repo": "household-food",
-        "message": "OCRの行ずれと税・値引きの誤読を抑える指示を追加",
-        "time": "07:12"
+        "repo": "n1sp",
+        "message": "docs: elevate profile with custom header and focused activity",
+        "time": "17:39"
       },
       {
-        "repo": "household-food",
-        "message": "レシートの複数行明細と税・割引の読み取り指示を具体化",
-        "time": "07:12"
+        "repo": "n1sp",
+        "message": "design: add a custom graphite profile header",
+        "time": "17:39"
       },
       {
-        "repo": "n1sp-desktop",
-        "message": "feat: add Phase 3 themes, wallpaper management and profile personalization",
-        "time": "07:09"
+        "repo": "n1sp",
+        "message": "docs: simplify and refresh GitHub profile README",
+        "time": "17:36"
       }
     ]
   },
   "languages": [
     {
-      "name": "TypeScript",
+      "name": "Java",
       "percent": 53,
-      "color": "#3178c6"
-    },
-    {
-      "name": "JavaScript",
-      "percent": 19,
-      "color": "#f1e05a"
+      "color": "#b07219"
     },
     {
       "name": "C#",
-      "percent": 12,
+      "percent": 14,
       "color": "#8b949e"
     },
     {
       "name": "Others",
-      "percent": 11,
+      "percent": 12,
       "color": "#8b949e"
     },
     {
-      "name": "Astro",
-      "percent": 5,
-      "color": "#8b949e"
+      "name": "TypeScript",
+      "percent": 11,
+      "color": "#3178c6"
+    },
+    {
+      "name": "HTML",
+      "percent": 10,
+      "color": "#e34c26"
     }
   ],
   "weeklyStats": {
-    "currentCommits": 9
+    "currentCommits": 28
   }
 }
