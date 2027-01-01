@@ -1,32 +1,32 @@
 {
-  "lastUpdated": "2026-12-31T22:53:55.251Z",
+  "lastUpdated": "2027-01-01T22:57:29.047Z",
   "yesterday": {
-    "commitCount": 11,
+    "commitCount": 10,
     "commits": [
       {
-        "repo": "n1sp",
-        "message": "docs: make profile voice casual and simplify tech stack",
-        "time": "17:42"
+        "repo": "household-food",
+        "message": "下書き削除をメニュー操作に統一 (#21)",
+        "time": "18:43"
       },
       {
-        "repo": "n1sp",
-        "message": "design: add cohesive tech stack graphic",
-        "time": "17:42"
+        "repo": "household-food",
+        "message": "購入履歴のスワイプ操作を外し下書き削除をメニューに統一",
+        "time": "18:43"
       },
       {
-        "repo": "n1sp",
-        "message": "docs: elevate profile with custom header and focused activity",
-        "time": "17:39"
+        "repo": "household-food",
+        "message": "下書き削除とスマホ向けの表示改善を取り込む (#20)",
+        "time": "18:38"
       },
       {
-        "repo": "n1sp",
-        "message": "design: add a custom graphite profile header",
-        "time": "17:39"
+        "repo": "household-food",
+        "message": "購入履歴から下書きと画像を削除できるようにし、お菓子代の予算消化を表示",
+        "time": "18:38"
       },
       {
-        "repo": "n1sp",
-        "message": "docs: simplify and refresh GitHub profile README",
-        "time": "17:36"
+        "repo": "household-food",
+        "message": "在庫・設定・購入取り消しの保存中にも待機表示を適用",
+        "time": "18:30"
       }
     ]
   },
@@ -58,6 +58,6 @@
     }
   ],
   "weeklyStats": {
-    "currentCommits": 28
+    "currentCommits": 36
   }
 }
